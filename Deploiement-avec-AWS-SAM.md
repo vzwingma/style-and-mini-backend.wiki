@@ -1,6 +1,6 @@
 Cette page décrit les différentes étapes et configuration pour le déploiement du backend en mode serverless sur AWS API Gateway et AWS Lambda
 
-# Déploiement du backend 
+# Création des templates de déploiement du backend 
 
 Le backend est déployé sous forme d'AWS Lambda qui exécute la fonction NodeJS.
 
