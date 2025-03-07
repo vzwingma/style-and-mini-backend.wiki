@@ -10,6 +10,29 @@
 
 A la racine, lancer l'exécution SAM Build
 
-``sh
+```sh
 sam build -t aws-deploy\template-infra-composer.yml
-``
+```
+
+ce qui donne le résultat suivant : 
+
+```log
+~\style-and-mini-backend> sam build -t template-infra-composer.yaml
+Building codeuri: ~\style-and-mini-backend runtime: nodejs18.x metadata: {'BuildMethod': 'esbuild', 'BuildProperties': {'EntryPoints': ['src/index.ts'],     
+'External': ['@aws-sdk/*', 'aws-sdk'], 'Minify': True}} architecture: x86_64 functions: StyleMiniBackend
+Running NodejsNpmEsbuildBuilder:CopySource
+Running NodejsNpmEsbuildBuilder:NpmInstall
+Running NodejsNpmEsbuildBuilder:EsbuildBundle
+
+Build Succeeded
+
+Built Artifacts  : .aws-sam\build
+Built Template   : .aws-sam\build\template.yaml
+
+Commands you can use next
+=========================
+[*] Validate SAM template: sam validate
+[*] Invoke Function: sam local invoke
+[*] Test Function in the Cloud: sam sync --stack-name {{stack-name}} --watch
+[*] Deploy: sam deploy --guided
+```
