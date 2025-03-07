@@ -1,4 +1,10 @@
-# Initialisation de la topologie
+# Déploiement du backend 
+
+Le backend est déployé sous forme d'AWS Lambda qui exécute la fonction NodeJS.
+
+La procédure s'appuie sur la documentation [AWS](https://docs.aws.amazon.com/lambda/latest/dg/typescript-package.html)
+
+## Initialisation de la topologie
 
 - Sur AWS, créer la topologie de déploiement avec l'Infrastructure Composer
 
@@ -35,4 +41,12 @@ Commands you can use next
 [*] Invoke Function: sam local invoke
 [*] Test Function in the Cloud: sam sync --stack-name {{stack-name}} --watch
 [*] Deploy: sam deploy --guided
+```
+
+## Déploiement
+
+Le déploiement est réalisé via la commande : 
+
+```bash
+sam deploy --guided
 ```
