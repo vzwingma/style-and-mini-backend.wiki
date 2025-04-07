@@ -10,7 +10,7 @@ La procédure s'appuie sur la documentation [AWS](https://docs.aws.amazon.com/la
 
 - Sur AWS, créer la topologie de déploiement avec l'Infrastructure Composer
 
-![image](https://github.com/user-attachments/assets/eb93aa50-cfcb-405e-901c-18a12b1e5d17)
+![image](https://github.com/user-attachments/assets/f866beeb-5816-4880-ad9c-bb8ba2f3231f)
 
 - Ensuite exporter ce fichier dans le repo sous le nom `template-infra-composer.yml`
 
