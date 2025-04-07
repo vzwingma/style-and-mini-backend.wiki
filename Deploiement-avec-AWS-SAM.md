@@ -45,9 +45,7 @@ Commands you can use next
 [*] Deploy: sam deploy --guided
 ```
 
-# Déploiement
-
-## Déploiement applicatif
+# Déploiement applicatif
 
 Le déploiement est réalisé via la commande : 
 
@@ -111,7 +109,7 @@ Ces pipelines sont représentées dans la figure suivante :
 - Build and Deploy: construit le package NodeJS, prépare les [fichiers de configuration SAM](https://github.com/vzwingma/style-and-mini-backend/tree/master/aws-deploy) et exécute le déployement sur AWS via SAM
 
 
-### Configurations
+## Configurations
 
 Pour que le déploiement via SAM fonctionne, des paramètres sont définis dans la configuration `settings/secrets/actions` de GitHub: 
 
@@ -126,7 +124,7 @@ Pour que le déploiement via SAM fonctionne, des paramètres sont définis dans 
 
 _Remarque_ : pour que la transformation SED fonctionne correctement, la variable `DATABASE_URL` doit être structurée de la façon suivante : `mongodb\+srv:\/\/<login>:<mot_de_passe>@<url_du_cluster_atlas>.mongodb.net\/`
 
-### CloudFormation - Déploiement avec SAM
+## CloudFormation - Déploiement avec SAM
 
 Une fois exécutée, le déploiement créé et met à jour une pipeline CloudFormation : 
 
