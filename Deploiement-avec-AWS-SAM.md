@@ -1,4 +1,4 @@
-Cette page décrit les différentes étapes et configuration pour le déploiement du backend en mode serverless sur AWS API Gateway et AWS Lambda
+Cette page décrit les différentes étapes et configuration pour le déploiement du backend en mode serverless sur AWS API Gateway et AWS Lambda et AWS S3
 
 # Création des templates de déploiement du backend 
 
@@ -45,7 +45,7 @@ Commands you can use next
 [*] Deploy: sam deploy --guided
 ```
 
-## Déploiement
+## Déploiement applicatif
 
 Le déploiement est réalisé via la commande : 
 
